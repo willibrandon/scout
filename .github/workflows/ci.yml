@@ -56,7 +56,7 @@ jobs:
     steps:
       - uses: actions/checkout@v7
       - name: Scan for secrets
-        uses: willibrandon/picket@4c9f7d28260bfe0a7334865c84db093519f6f57f # v0.2.12
+        uses: willibrandon/picket@f875327ff52739297479502ede8563b79eadf5ae # v0.3.0
         with:
           ignore-path: .picketignore
           cache-mode: secret-hash-only
